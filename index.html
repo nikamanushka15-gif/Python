@@ -6,7 +6,7 @@
     <style>
         body {
             font-family: Arial, sans-serif;
-            background-color: #0a192f;
+            background-color:  #0a192f;
             color: #ccd6f6;
             text-align: center;
             padding: 40px;
@@ -24,17 +24,26 @@
 
         .grid {
             display: grid;
-            grid-template-columns: repeat(4, 1fr); /* 3 columns */
+            grid-template-columns: 1fr;
             gap: 20px;
             margin-top: 30px;
         }
-
         .card {
-            background-color: #112240;
-            padding: 20px;
-            border-radius: 12px;
-            transition: 0.3s;
-        }
+    background-color: #112240;
+    padding: 25px;
+    width: 500px;          /* increases box width */
+    height: 70px;          /* increases box height */
+    margin: 20px auto;
+    border-radius: 15px;
+    font-size: 28px;       /* bigger text */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s ease;
+    box-shadow: 0 0 10px rgba(100,255,218,0.3);
+}
+        
+
 
         .card a {
             text-decoration: none;
@@ -43,12 +52,12 @@
         }
 
         .card:hover {
-            background-color: #64ffda;
-            color: #0a192f;
+            background-color:#112240;
+            color:  #00e6b8;
         }
 
         .card:hover a {
-            color: #0a192f;
+            color: #00e6b8;
         }
     </style>
 </head>
@@ -60,19 +69,17 @@
 
     <div class="container">
         <div class="grid">
+            <div class="card"><a href="P Practical 1 EDS.pdf">📄 Python Laboratory Practical 1</a></div>
+            <div class="card"><a href="P Practical 2 EDS.pdf">📄 Python Laboratory Practical 2</a></div>
+
+            <div class="card"><a href="P Practical 3 EDS.pdf">📄 Python Laboratory Practical 3</a></div>
+            <div class="card"><a href="P Practical 4 EDS.pdf">📄 Python Laboratory Practical 4</a></div>
+            <div class="card"><a href="P Practical 5 EDS.pdf">📄 Python Laboratory Practical 5</a></div>
+
+            <div class="card"><a href="Python Essential 1&2.pdf">📄 Cisco Certificates</a></div>   
             <div class="card"><a href="IBM DV.jpg">📄 IBM DV</a></div>
-
-            <div class="card"><a href="P Practical 1 EDS.pdf">📄 Practical 1</a></div>
-            <div class="card"><a href="P Practical 2 EDS.pdf">📄 Practical 2</a></div>
-
-            <div class="card"><a href="P Practical 3 EDS.pdf">📄 Practical 3</a></div>
-           <div class="card"><a href="P Practical 4 EDS.pdf">📄 Practical 4</a></div>
-           <div class="card"><a href="P Practical 5 EDS.pdf">📄 Practical 5</a></div>
-
-           <div class="card"><a href="Python Essential 1&2.pdf">📄 Essential 1 & 2</a></div>
-
-            <!-- Extra empty cards to complete 4x3 layout -->
-            
+             <div class="card"><a href="https://youtu.be/0cJo0B4XNA0?si=ptOhWYe7Z1GuJQ7_"> String Operation</a></div>
+           
 
         </div>
     </div>
